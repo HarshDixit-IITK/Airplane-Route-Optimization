@@ -124,3 +124,12 @@ First program takes parameters from the user as discussed above then checks for 
 
 ## 5. Testing
 Generally I used try except function for detecting errors however I also have an extra file called ItinerartList_TEST.py and in that file I have print functions every for every step to see mistakes, errors and possible calculation mistakes. I used try except methods for opening files which is located in the itinerarylist method and also in the main_code when user try to type airport codes into the GUI and mistypes it detects the errors and pops up messageboxes for that also if user don’t select an aircraft it also brings up a messagebox some examples shown below. There are some imporvements should be made on the testing part as a future work.
+
+
+
+## 6. ACCESSING THE GUI THROUGH COMMAND PROMPT:
+1. git clone https://github.com/HarshDixit-IITK/Airplane-Route-Optimization.git
+2. cd Airplane-Route-Optimization
+3. python main_code.py
+
+
